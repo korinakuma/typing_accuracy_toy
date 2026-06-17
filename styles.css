@@ -29,3 +29,7 @@ body {
     font-size: 64px;
     color: rgb(112, 239, 112);
 }
+
+.error {
+    color:red;
+}
